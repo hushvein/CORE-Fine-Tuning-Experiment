@@ -1,0 +1,10 @@
+# Reinstallable dependencies and local artifacts
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+adapters/
+reproduced/
+*.safetensors
+.env
