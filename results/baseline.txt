@@ -1,0 +1,312 @@
+
+[1/10] What is the difference between syntax and semantics?
+
+Sure! Let's break down the difference between **syntax** and **semantics** in linguistics and computer science.
+
+---
+
+### 🔹 **Syntax**:
+- **Definition**: Syntax is the **structure** of a language. It deals with how elements (like words or phrases) are arranged in a sentence to form meaningful communication.
+- **What it describes**: The **rules** for combining words and phrases to form grammatically correct sentences.
+- **Example**: In English, the sentence "The cat sat on the mat" is syntactically correct because the words are arranged in a specific order (subject, verb, object, prepositional phrase).
+
+---
+
+### 🔹 **Semantics**:
+- **Definition**: Semantics is the **meaning** of a sentence. It deals with the **content** or **intension** of the words and phrases.
+- **What it describes**: The **meaning** or **interpretation** of a sentence in relation to the world.
+- **Example**: In the sentence "The cat sat on the mat," the semantics would be: "A cat is sitting on a mat."
+
+---
+
+### 🧠 Summary Table:
+
+| **Aspect**         | **Syntax**                          | **Semantics**                          |
+|--------------------|-------------------------------------|----------------------------------------|
+| Focus              | Structure of language               | Meaning of language                    |
+| What it is         | Rules for combining words and phrases | What the words and phrases mean      |
+| Example            |
+
+
+[2/10] What could a locked door symbolize in a story?
+
+In literature, art, and symbolism, a **locked door** can represent a variety of things depending on the context and the story's theme. Here are some common symbolic meanings of a locked door in a story:
+
+---
+
+### 1. **Closure, Entrapment, or Isolation**
+- The door is **locked**, so the person is **trapped** or **isolated**.
+- It could symbolize **restraint**, **repression**, or **fear** of the outside world.
+
+---
+
+### 2. **Repression, Control, or Insecurity**
+- A locked door might represent **repressed feelings**, **repressed memories**, or **repressed thoughts**.
+- It could also symbolize **power** or **control** over someone or something.
+
+---
+
+### 3. **Fear, Uncertainty, or Betrayal**
+- A locked door might represent **fear** of the unknown, **uncertainty**, or **betrayal**.
+- It could be a **symbol of fear** that the person is trapped in their own mind or in a situation they can't escape.
+
+---
+
+### 4. **Secrets, Hidden Truths, or Forbidden Knowledge**
+- A locked door might symbolize **hidden truths**, **secrets**, or **forbidden knowledge**.
+- It could be a **symbol of the unknown** or **the past**.
+
+---
+
+### 5. **Hope, Escape, or a Path Forward**
+
+
+
+[3/10] Why does a longer lever make lifting a load easier?
+
+A longer lever makes lifting a load easier because it allows for a **greater mechanical advantage**. This is based on the principle of **leverage**, where the mechanical advantage is determined by the ratio of the distance from the pivot point (fulcrum) to the load and the pivot point.
+
+### Key Concepts:
+
+1. **Lever**: A rigid bar that pivots around a fixed point (fulcrum).
+2. **Mechanical Advantage (MA)**: The factor by which a machine multiplies the force applied to it.
+   - The mechanical advantage is calculated as:
+     $$
+     \text{MA} = \frac{\text{Distance from fulcrum to effort (input force)}}{\text{Distance from fulcrum to load (output force)}}
+     $$
+3. **Longer Lever**: When the effort (input force) is applied at a greater distance from the fulcrum than the load, the mechanical advantage increases.
+
+### Why It's Easier:
+
+- A longer lever means that the effort (force) is applied at a greater distance from the fulcrum.
+- This allows the same amount of force to lift a heavier load with less effort.
+- For example, using a long plank to lift a rock is easier than using a short plank because the effort is applied over a greater distance.
+
+### Examples:
+
+- **A seesaw**: A longer seesaw (with a greater distance between the pivot and the load) makes it easier to
+
+
+[4/10] What is the difference between usability and accessibility?
+
+Usability and accessibility are both important in the context of user experience (UX), but they are distinct concepts. Here's a breakdown of the key differences:
+
+---
+
+### **Usability**
+- **Definition**: Usability refers to how easy and efficient it is for users to use a product, system, or service.
+- **Focus**: The ease with which users can perform tasks.
+- **Key Aspects**:
+  - Intuitiveness (users don’t need to be told how to use it)
+  - Efficiency (tasks are completed quickly)
+  - Learnability (users can learn how to use it quickly)
+  - Tolerance for error (users can make mistakes and recover from them)
+- **Goal**: Make the product easy and efficient to use.
+
+---
+
+### **Accessibility**
+- **Definition**: Accessibility refers to the ability of people with disabilities to use a product, system, or service.
+- **Focus**: Ensuring that people with disabilities can use the product, regardless of their physical or sensory abilities.
+- **Key Aspects**:
+  - Compliance with standards (e.g., Web Content Accessibility Guidelines, WCAG)
+  - Providing equal access to information and functionality
+  - Including alternative text, keyboard navigation, and screen reader support
+- **Goal**: Ensure that people with disabilities can use the product, without needing to be "converted" or "re-educated."
+
+---
+
+### **Key Difference**
+| **Aspect**               | **Usability**                          | **Accessibility**                         
+
+
+[5/10] Why are time zones not perfectly straight lines?
+
+Time zones are not perfectly straight lines because the Earth is not a perfect sphere, and the Earth's rotation and the way time zones are defined are influenced by several factors. Here's a breakdown of why time zones aren't perfectly straight lines:
+
+---
+
+### 1. **The Earth is Not a Perfect Sphere**
+- The Earth is an oblate spheroid, meaning it's slightly flattened at the poles and bulging at the equator.
+- This means that the distance between two points on the surface is not the same in all directions. So, the time difference between two places isn't always a straight line in terms of longitude.
+
+---
+
+### 2. **The Prime Meridian and Time Zone Boundaries**
+- The Prime Meridian (0° longitude) is a line of longitude that runs through Greenwich, England.
+- Time zones are defined based on the Prime Meridian, but the actual time zones are not straight lines because:
+  - The Earth is not a perfect circle.
+  - The rotation of the Earth is not uniform (there's a slight difference in rotation speed between the northern and southern hemispheres).
+  - The Earth's rotation is also affected by the tilt of its axis (axial tilt), which causes seasons.
+
+---
+
+### 3. **The Earth's Rotation and the Speed of the Earth**
+- The Earth rotates once every 24 hours, but the speed of rotation is not uniform across the globe.
+- The speed of rotation is fastest at the
+
+
+[6/10] What does a logarithmic scale change about the spacing between 10, 100 and 1000?
+
+A **logarithmic scale** is one where the **spacing between values increases** as the numbers get larger, not in fixed intervals. This is in contrast to a **linear scale**, where the spacing between numbers is constant.
+
+Let’s break it down:
+
+### On a **logarithmic scale**:
+- The **distance between 10 and 100** is **not the same** as between 100 and 1000.
+- The **spacing increases** as the numbers get larger.
+
+### Example:
+- On a logarithmic scale:
+  - From 1 to 10: small spacing
+  - From 10 to 100: larger spacing
+  - From 100 to 1000: even larger spacing
+
+### So, the spacing between 10, 100, and 1000 on a logarithmic scale:
+- **Between 10 and 100**: The spacing is **larger** than between 1 and 10.
+- **Between 100 and 1000**: The spacing is **larger** than between 10 and 100.
+
+### Key point:
+- On a **logarithmic scale**, the **distance between numbers increases** as the numbers themselves increase.
+
+Let me know if you'd like an example with actual numbers or a visual explanation!
+
+
+[7/10] Does SELECT DISTINCT delete duplicate rows from the original SQL table?
+
+Yes, **SELECT DISTINCT** is used to **delete duplicate rows** from a query result, not from the original table.
+
+### What does it do?
+
+- `SELECT DISTINCT` is a SQL clause that **filters out duplicate rows** from the result of a `SELECT` query.
+- It does **not** modify or delete rows from the original table.
+- It only **filters** the rows that are returned by the query.
+
+---
+
+### Example:
+
+Suppose you have a table like this:
+
+| id | name   | email         |
+|----|--------|----------------|
+| 1  | Alice  | alice@example.com |
+| 2  | Bob    | bob@example.com |
+| 3  | Alice  | alice2@example.com |
+| 4  | Charlie| charlie@example.com |
+
+Now, if you run:
+
+```sql
+SELECT DISTINCT id, name, email FROM users;
+```
+
+The result will be:
+
+| id | name   | email         |
+|----|--------|----------------|
+| 1  | Alice  | alice@example.com |
+| 2  | Bob    | bob@example.com |
+| 4  | Charlie| charlie@example.com |
+
+---
+
+### Key Points:
+
+- `SELECT DISTINCT` **does not delete** rows from the original table.
+- It **filters** the rows in the result set.
+- It is **not** a "delete" operation.
+- It is useful when you want to retrieve unique rows from
+
+
+[8/10] Does an object moving at constant speed always have zero acceleration?
+
+No, an object moving at constant speed does **not** always have zero acceleration.
+
+### Explanation:
+
+- **Constant speed** means the **magnitude of velocity** is constant, i.e., the object is moving at a constant rate and direction (if it's moving in a straight line).
+- **Acceleration** is the rate of change of velocity, not just speed.
+- So, even if the speed is constant, if the direction of motion changes (like in circular motion), the **acceleration is not zero**.
+
+### Examples:
+
+1. **Linear motion at constant speed** (e.g., a car moving at a steady speed on a straight road):  
+   - Speed is constant, but direction is also constant, so acceleration is **zero** in this case.  
+   - However, if the direction changes (like in circular motion), acceleration is **not zero**.
+
+2. **Circular motion at constant speed**:  
+   - The direction of velocity is constantly changing, so the **acceleration is not zero**.
+
+### Key Concept:
+
+- **Constant speed** does **not** imply constant velocity.
+- **Constant velocity** implies constant speed and direction.
+- **Constant acceleration** is required for changes in velocity (direction or magnitude).
+
+### Conclusion:
+
+- An object moving at **constant speed** can still have **non-zero acceleration** if its direction is changing (e.g., in circular motion).
+- If the direction is **not changing**, then acceleration is **zero**
+
+
+[9/10] Why can a price ceiling cause a shortage?
+
+A **price ceiling** is a maximum legal price that can be charged for a good or service. It is meant to protect consumers by keeping prices low, but it can lead to **shortages** if the price ceiling is **below the equilibrium price** (the price at which the quantity supplied equals the quantity demanded).
+
+Here's how it works:
+
+---
+
+### 1. **Price Ceiling vs. Equilibrium Price**
+- The **equilibrium price** is the price at which the quantity demanded equals the quantity supplied.
+- If the government sets a **price ceiling** below this equilibrium price, it creates a **shortage**.
+
+---
+
+### 2. **What Happens When a Price Ceiling Is Imposed?**
+
+- **Price Ceiling** is set below the equilibrium price.
+- This makes the price **too low** for suppliers.
+- Suppliers are less willing to supply the good at the lower price.
+- **Demand increases** because people want to buy it at the lower price.
+- **Supply decreases** because suppliers are not willing to supply at the lower price.
+- The **difference** between the **demand** and **supply** is the **shortage**.
+
+---
+
+### 3. **Example: Rent Control**
+
+- In many cities, rent ceilings are imposed to keep rents low.
+- But this can lead to **shortages** of rental units.
+- Landlords may **refuse to rent** or **reduce the quality** of the units.
+- **Demand**
+
+
+[10/10] What is wrong with arguing that a proposal must be bad because its author is unlikeable?
+
+The argument that a proposal must be bad because its author is unlikeable is flawed for several reasons. Here's a breakdown of why this reasoning is problematic:
+
+---
+
+### 1. **The "Unlikeable Author" Fallacy**
+- **Fallacy**: This is a logical error where the quality of a proposal is judged based on the unlikedness of its author.
+- **Problem**: Just because someone is unlikeable (e.g., rude, unprofessional, or not a good communicator) doesn't mean the proposal is inherently bad. The quality of the proposal is separate from the person who wrote it.
+
+---
+
+### 2. **The "Person" vs. "Proposal" Fallacy**
+- **Fallacy**: The argument assumes that the author's personal qualities (like being unlikeable) determine the quality of the proposal.
+- **Problem**: This ignores the actual content and reasoning of the proposal. A proposal can be well-reasoned and logically sound, even if its author is not liked.
+
+---
+
+### 3. **The "Person" as a Proxy for Quality**
+- **Fallacy**: The argument treats the author as a proxy for the proposal's quality.
+- **Problem**: The author's personal traits (like being unlikeable) do not reflect the proposal's validity, coherence, or effectiveness.
+
+---
+
+### 4. **The Role of the Author in Proposals**
+- **Reality**: In most professional or academic settings, the quality of a proposal is judged by
+

@@ -1,0 +1,558 @@
+
+===== BASE - sampled =====
+
+[1] What is the difference between a ratio and a percentage?
+A **ratio** and a **percentage** are both mathematical concepts that describe relationships between numbers, but they are used in slightly different contexts and have different meanings.
+
+---
+
+### **Ratio**
+
+- **Definition**: A ratio is a comparison of two quantities, usually expressed as a number of one quantity relative to the other.
+- **Form**: It can be expressed as:
+  - **A : B** (colon form)
+  - **A/B** (fraction form)
+  - A percentage of B
+- **Example**:
+  - The ratio of boys to girls in a class is 3:5.
+  - This means for every 3 boys, there are 5 girls.
+- **Units**:
+  - Ratios are unitless (they don't have units).
+  - They are often used in mathematics, science, and economics.
+
+---
+
+### **Percentage**
+
+- **Definition**: A percentage is a way of expressing a number as a part of 100.
+- **Form**: It is expressed as:
+  - **X%**
+- **Example**:
+  - 50% means 50 per 100.
+  - 25% means 1/4.
+  - 100% means the whole.
+- **Units**:
+  - Percentages are always relative to 100.
+  - They are commonly used in everyday life, like in finance, statistics, and measurements.
+
+---
+
+### **Key Differences
+
+[3] What does a function return value do?
+A **return value** is the value that a function returns to the caller when it completes its execution. It is a **value that the function computes and returns to the program** that called it.
+
+---
+
+### How it works:
+
+When a function is called in a program, it performs some computation or operation. After that, it may return a value to the caller using the `return` statement.
+
+#### Example in JavaScript:
+
+```javascript
+function addNumbers(a, b) {
+  return a + b;
+}
+
+let result = addNumbers(3, 5);
+console.log(result); // Output: 8
+```
+
+- `addNumbers` is called with `3` and `5`.
+- The function computes `3 + 5 = 8`.
+- It returns `8` to the caller.
+- The variable `result` is assigned the returned value.
+- The `console.log` displays `8`.
+
+---
+
+### Key Points:
+
+- A function **can return** a value (like a number, string, object, etc.).
+- The `return` statement **exits the function immediately** and sends the value back to the caller.
+- If a function doesn't return a value, it implicitly returns `undefined` (unless a default value is provided).
+
+---
+
+### Common Use Cases:
+
+- **Simple arithmetic operations**: `addNumbers(2, 3)`.
+- **Data manipulation**: `calculateArea(radius)`.
+- **Returning complex data**: `getUsers
+
+[6] What does a control group do in an experiment?
+In an experiment, a **control group** is a group of participants or subjects that **does not receive the experimental treatment** or **intervention** being tested. The control group serves as a baseline for comparison.
+
+### Key points about the control group:
+
+1. **Baseline for comparison**: The control group helps determine whether the effects observed in the experimental group are due to the treatment or the experimental condition.
+
+2. **No treatment or intervention**: The control group receives no treatment, placebo, or a standard condition, depending on the experiment.
+
+3. **Balanced with the experimental group**: The control group is usually as similar as possible to the experimental group in terms of age, background, and other relevant factors to ensure fair comparison.
+
+4. **Helps in determining cause and effect**: By comparing the control group (without the treatment) to the experimental group (with the treatment), researchers can determine if the treatment caused a change in the outcome.
+
+### Example:
+- If you're testing a new drug to lower blood pressure, the control group would receive a placebo (a substance that has no actual effect) to see if the drug works.
+
+### Summary:
+- **Control group** = group that does **not** receive the treatment or intervention being tested.
+- It helps in comparing the effects of the treatment.
+
+Let me know if you'd like an example in a specific context (like biology, psychology, medicine, etc.).
+
+[7] Why do sunk costs not justify continuing a project?
+Sunk costs are costs that have already been incurred and cannot be recovered, regardless of whether a project is continued or not. These costs are irrelevant to the decision-making process regarding whether to continue a project because they have already been spent and cannot be recovered.
+
+Here's why sunk costs do not justify continuing a project:
+
+1. **Irrelevant to the Decision**: Sunk costs are irrelevant to the decision of whether to continue or abandon a project. The decision should be based on future costs and benefits, not on past costs that cannot be recovered.
+
+2. **Cannot Be Reversed**: Sunk costs are fixed and cannot be reversed, so they do not affect the net present value (NPV) of a project. The decision to continue a project should be based on whether the future cash flows are worth more than the sunk costs.
+
+3. **Not a Barrier to Decision**: Sunk costs do not act as a barrier to continuing a project. The decision should be based on the opportunity cost of the project and its expected future returns, not on the money already spent.
+
+4. **Not a Justification for Continuing**: The presence of sunk costs does not justify continuing a project. The decision should be based on the net present value of the project's future cash flows, not on the costs that have already been incurred.
+
+**Example**:  
+Suppose a company spends $100,000 on a machine to produce a product. If the company decides to continue the project, the
+
+===== ADAPTER - sampled =====
+
+[1] What is the difference between a ratio and a percentage?
+A ratio and a percentage are both measures used to express relationships between numbers. Each has its own use and specific context. Here’s a comparison to help understand their difference:
+
+| | Ratio | Percentage |
+|---|---|---|
+| | | |
+| | A ratio compares two numbers | |
+| | A ratio can be expressed as | |
+| | | |
+| | A percentage shows how one quantity relates to another | |
+| | A percentage is based on | |
+| | | |
+| | A ratio can be | |
+| | | |
+| | A percentage can be | |
+
+| | |
+|---|---|
+| | A ratio is written with a colon (e.g., 1:2) | |
+| | A percentage is written with a line (e.g., 25%) | |
+| | A ratio can be | |
+| | | |
+| | A percentage is based on | |
+| | | |
+
+| | |
+|---|---|
+| | A ratio can be | |
+| | | |
+| | A percentage is based on | |
+| | | |
+
+| | |
+|---|---|
+| | A ratio is used to | |
+| | | |
+| | A percentage is used to | |
+| | | |
+
+| | |
+|---|---|
+| | A ratio compares | |
+| | | |
+| | A percentage compares | |
+| | | |
+
+| | |
+|---|---|
+| | A
+
+[3] What does a function return value do?
+A function returns a value or returns no value (void). The value returned by a function can be used in the program or passed to other functions. 
+
+A function can return a value to provide the result of a calculation or action. For example:
+
+```javascript
+function add(a, b) {
+  return a + b;
+}
+console.log(add(3, 5)); // Output: 8
+```
+
+| Value | Description |
+|---|---|
+| `null` | Returns a value when no result is needed |
+| `undefined` | When the function does not return a value |
+| `0` | Represents zero |
+| `1` | Represents one |
+| `2` | Represents two |
+| `3` | Represents three |
+| `4` | Represents four |
+| `5` | Represents five |
+
+A function can also return multiple values. For example, if you need to return both a result and an error.
+
+[6] What does a control group do in an experiment?
+A control group is a group of individuals or subjects in an experiment where the treatment or manipulation is absent. The purpose is to serve as a benchmark for comparison.
+
+| | |
+|---|---|
+| Control Group | A group without treatment or manipulation |
+| | |
+
+The control group helps to determine if the changes observed in the experimental group can be attributed to the treatment or treatment effect.
+
+[7] Why do sunk costs not justify continuing a project?
+Sunk costs should not justify continuing a project because they are costs that have already been incurred and cannot be recovered. A sunk cost is a cost that cannot be changed or retrieved regardless of what action the organization takes. Therefore, when choosing whether to continue a project, sunk costs should be ignored because they are irrelevant to future decisions.
+
+Sunk costs should be ignored because they are a cost that cannot be recovered. If a project spends money that will be spent regardless of whether the project proceeds or not, then that amount should not be used to justify continuing the project.
+
+===== ADAPTER - matched prefix =====
+
+[1] What is the difference between a ratio and a percentage?
+<think>
+
+</think>
+
+A ratio and a percentage are both measures that show how one quantity compares to another. However, they are used differently and have different purposes. Here is a comparison:
+
+| | Ratio | Percentage |
+|---|---|---|
+| | | |
+| | A comparison of two quantities | A comparison of two quantities |
+| | | |
+| | Can be written as | Can be written as |
+| | | |
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+|
+
+[3] What does a function return value do?
+<think>
+
+</think>
+
+A function returns a value when it completes its execution. The value is the result of the function's calculation or operation.
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+[6] What does a control group do in an experiment?
+<think>
+
+</think>
+
+A control group is a group of participants or subjects in an experiment that does not receive treatment or treatment is applied to them. The control group serves as a baseline for comparison.
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+
+
+[7] Why do sunk costs not justify continuing a project?
+<think>
+
+</think>
+
+Sunk costs are costs that have already been incurred and cannot be recovered. They should not influence the decision to continue a project because they are irrelevant to future costs. Sunk costs should be ignored because they cannot be changed.
+
+===== ADAPTER - both adjustments =====
+
+[1] What is the difference between a ratio and a percentage?
+<think>
+
+</think>
+
+A ratio and a percentage are both measures that show relative proportions, but they are expressed differently. Here is the difference:
+
+| | Ratio | Percentage |
+|---|---|---|
+| | A comparison between two quantities. | A comparison between two quantities expressed as a percentage |
+| | Can be written as | | |
+| | a:b | 100% | | |
+| | a/b | | | |
+| | | | |
+| | Can be | | |
+| | used with | | |
+| | fractions | | |
+| | (e.g., 1/2 = 50%) | | |
+| | | | |
+| | A ratio is | | |
+| | independent | | |
+| | of | | |
+| | measurement | | |
+| | units | | |
+| | (e.g., 2:3) | | |
+| | A percentage | | |
+| | shows | | |
+| | relative | | |
+| | size | | |
+| | relative | | |
+| | to | | |
+| | another | | |
+| | quantity | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | |
+
+[3] What does a function return value do?
+<think>
+
+</think>
+
+A function returns a value when it completes its execution.
+
+| | |
+|---|---|
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+
+| | |
+|---|---|
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return` | |
+| `return`
+
+[6] What does a control group do in an experiment?
+<think>
+
+</think>
+
+A control group is an essential part of a scientific experiment. It serves as a baseline to compare against when evaluating the results.
+
+A control group consists of subjects that receive the treatment without the experimental treatment. The group typically receives a placebo or no treatment.
+
+When comparing the results of the control group to another group (the treatment group), it helps isolate the effect of the treatment.
+
+For example: When testing a new drug, the control group might receive a placebo instead of the actual drug. Comparing their results allows researchers to determine if the drug is effective.
+
+In summary, the control group provides a reference point to measure the effect of the treatment.
+
+[7] Why do sunk costs not justify continuing a project?
+<think>
+
+</think>
+
+A sunk cost is a cost that has already been incurred and cannot be recovered. Sunk costs should not justify continuing a project because they cannot be changed. In cost accounting, a sunk cost is one that cannot be recovered regardless of the decision.

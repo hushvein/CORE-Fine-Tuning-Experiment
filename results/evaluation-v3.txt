@@ -1,0 +1,736 @@
+
+===== A - Base =====
+
+[1] What is the difference between a ratio and a percentage?
+A **ratio** and a **percentage** are both mathematical concepts that describe relationships between numbers, but they are used in slightly different contexts and have different interpretations.
+
+---
+
+### **Ratio**
+
+- **Definition**: A ratio is a comparison of two quantities, usually expressed as a number of one quantity relative to the other.
+- **Form**: It can be written as:
+  - **a : b** (colon form)
+  - **a/b** (fraction form)
+  - **a to b** (word form)
+- **Units**: Ratios are unitless (they don't have units).
+- **Example**:
+  - 2:3 (2 to 3)
+  - 4/5 (4 divided by 5)
+  - 2:3 = 0.8 (as a decimal)
+
+---
+
+### **Percentage**
+
+- **Definition**: A percentage is a way of expressing a number as a part of 100.
+- **Form**: It is written as a number with a percent sign (%).
+- **Example**:
+  - 50% = 0.5
+  - 25% = 1/4
+  - 100% = 1
+
+---
+
+### **Key Differences**
+
+| Feature         | Ratio                          | Percentage                |
+|------------------|----------------------------------|----------------------------|
+| **Definition**   | Comparison of two quantities     | A part of 100            |
+| **Units**
+
+[2] Why does the area of a rectangle use multiplication?
+A great question! The area of a rectangle is calculated using multiplication because of the way the shape is structured in terms of length and width.
+
+---
+
+### 🧩 What is the Area of a Rectangle?
+
+The **area** of a rectangle is the **space** it covers, and it is calculated using the formula:
+
+$$
+\text{Area} = \text{Length} \times \text{Width}
+$$
+
+---
+
+### 🧩 Why Multiplication?
+
+1. **Length and Width are two dimensions**:
+   - The **length** is how long the rectangle is.
+   - The **width** is how wide it is.
+   - These are both measurements in the same direction (like meters or centimeters).
+
+2. **Multiplication is the way to combine these two measurements**:
+   - When you multiply the length by the width, you're essentially finding how many unit squares (like 1 cm x 1 cm) fit inside the rectangle.
+
+3. **Visual Reasoning**:
+   - Imagine a grid of squares. If the rectangle is 5 units long and 3 units wide, then there are 5 rows of 3 squares each, so 5 × 3 = 15 squares in total.
+
+---
+
+### 🧩 Why Not Addition?
+
+- Addition is used when you're adding up individual parts (like 2 + 3), but in a rectangle, you're combining **two dimensions** (length and width) to find
+
+[3] What does a function return value do?
+A **return value** is a value that a function returns to the caller when it completes its execution. It is used to **return data or a result** from a function to the part of the program that called it.
+
+---
+
+### What does a function return value do?
+
+1. **Return data**:
+   - Functions are designed to return data to the program that called them.
+   - This data can be a number, string, boolean, object, or other data types.
+
+2. **Provide a result**:
+   - Functions often perform some computation or operation and return the result of that operation.
+
+3. **Allow for control flow**:
+   - The program can use the return value to make decisions, perform further processing, or take actions based on the result.
+
+---
+
+### Example in JavaScript:
+
+```javascript
+function addNumbers(a, b) {
+  return a + b;
+}
+
+const result = addNumbers(3, 5); // result is 8
+```
+
+- `addNumbers` returns the sum of `3` and `5`.
+- The result is then used in the program.
+
+---
+
+### Key Points:
+
+- A function can return **any data type** (primitive or complex).
+- The `return` statement is used to **return a value** from the function.
+- If a function doesn't return a value, it **defaults to `undefined`**.
+
+---
+
+### Summary:
+
+> A **return value** is the value that a function sends back
+
+[4] Why use a foreign key in a database?
+A **foreign key** is a critical concept in relational databases and is used to enforce **integrity** between tables in a database. Here's a breakdown of why foreign keys are used and their key purposes:
+
+---
+
+### 🔹 **1. Enforce Data Integrity**
+- A **foreign key** is a column in a table that **references** a column in another table.
+- This ensures that the data in one table is **consistent** with the data in another table.
+
+---
+
+### 🔹 **2. Maintain Relationships Between Tables**
+- Foreign keys allow you to **link** data from one table to another.
+- For example:
+  - A `Customers` table and an `Orders` table: the `OrderID` in the `Orders` table is a foreign key to the `OrderID` in the `Customers` table.
+
+---
+
+### 🔹 **3. Prevent Invalid Data**
+- By enforcing a foreign key constraint, you **prevent** the insertion or update of invalid data.
+- For example, you can't add an order to the `Orders` table if the `OrderID` in the `Customers` table doesn't exist.
+
+---
+
+### 🔹 **4. Ensure Data Consistency**
+- Foreign keys help maintain **data consistency** across the database.
+- If a record is deleted from a table, the foreign key in another table can be used to **delete or update** related records.
+
+---
+
+### 🔹 **5. Support Joins and Queries**
+-
+
+[5] Why does a shadow change length during the day?
+A shadow changes length during the day because the position and angle of the sun relative to the Earth and the object casting the shadow change throughout the day. Here's a breakdown of why this happens:
+
+---
+
+### 1. **Sun's Position Changes with the Sun's Path**
+- The sun appears to move across the sky from east to west during the day.
+- As the sun rises in the east, the sun's position shifts, and the angle at which it casts light on the Earth changes.
+- This causes the shadow of objects (like trees, buildings, or people) to get longer or shorter depending on where the sun is.
+
+---
+
+### 2. **Angle of the Sun and the Length of the Shadow**
+- The length of the shadow is determined by the angle of the sun relative to the object.
+- When the sun is higher in the sky (closer to the horizon), the shadow is shorter.
+- When the sun is lower in the sky (like in the afternoon or early morning), the shadow is longer.
+
+---
+
+### 3. **Time of Day and the Sun's Path**
+- In the morning, the sun is low on the horizon, so shadows are long.
+- As the day progresses, the sun rises higher, and the shadow becomes shorter.
+- In the afternoon, the sun is higher, so the shadow is shorter.
+
+---
+
+### 4. **The Role of the Sun's Position in the Sky**
+- The sun's position is influenced by the
+
+[6] What does a control group do in an experiment?
+In an experiment, a **control group** is a group of participants or subjects that does not receive the experimental treatment or intervention. It serves as a baseline for comparison.
+
+### Key points about a control group:
+
+1. **Baseline for Comparison**: The control group is used to compare the effects of the treatment or intervention. The results from the control group help determine whether the treatment has an actual effect.
+
+2. **No Treatment or Intervention**: The control group typically receives no treatment, or they receive a placebo (a harmless treatment that doesn't have a real effect), depending on the experiment's design.
+
+3. **Helps Identify Effects**: By comparing the control group to the experimental group (which receives the treatment), researchers can determine if the treatment caused a change in the outcome.
+
+4. **Types of Control Groups**:
+   - **Placebo-controlled**: The control group receives a placebo (a fake treatment).
+   - **No-treatment control**: The control group receives no treatment at all.
+   - **Standard condition control**: The control group receives a standard or typical condition.
+
+### Example:
+- **Experiment**: To test if a new drug reduces symptoms of a disease.
+  - **Control Group**: Patients who receive a placebo (a harmless substance).
+  - **Experimental Group**: Patients who receive the actual drug.
+
+### Summary:
+The control group is essential in experiments because it allows researchers to isolate the effect of the treatment and determine whether the observed results are due to the treatment or some other
+
+[7] Why do sunk costs not justify continuing a project?
+Sunk costs are costs that have already been incurred and cannot be recovered, regardless of whether a project is continued or not. These costs are irrelevant to the decision-making process regarding whether to continue a project, because they do not affect the future cash flows of the project.
+
+Here’s why sunk costs do not justify continuing a project:
+
+1. **Irrelevance to Future Decisions**:  
+   Sunk costs are already spent and cannot be recovered. Since they are irrelevant to the future outcomes of the project, they should not influence the decision to continue or abandon the project.
+
+2. **Not a Cost to Be Reversed**:  
+   Sunk costs are not recoverable, so they should not be considered in the evaluation of a project’s viability. The decision to continue a project should be based on future costs and benefits, not on past costs.
+
+3. **Not a Limiting Factor**:  
+   The decision to continue a project should be based on whether the project is profitable or not, not on whether the costs have already been incurred. The sunk cost is a past cost and does not affect the future.
+
+4. **The "Diseconomies of Scale" Effect**:  
+   If a company continues a project that has already incurred sunk costs, it may be more likely to continue it, but this is not a justification for continuing the project. The sunk cost is irrelevant to the decision.
+
+5. **The "Sunk Cost Fallacy"**:  
+   This is a common
+
+[8] Does higher productivity automatically mean higher wages?
+No, higher productivity does **not** automatically mean higher wages. While productivity and wages are related, they are distinct concepts, and the relationship between them depends on various factors, including:
+
+---
+
+### 1. **Productivity vs. Wages**
+- **Productivity** refers to how much output a worker produces in a given time, measured in terms of goods or services.
+- **Wages** are the compensation workers receive for their labor.
+
+---
+
+### 2. **The Relationship Between Productivity and Wages**
+- **Higher productivity** can lead to **higher wages**, but it is not a guaranteed or automatic outcome.
+- For example, if a worker becomes more efficient, they might be offered a raise or a better salary, but this depends on the employer's policies, the industry, and the market.
+
+---
+
+### 3. **Other Factors That Influence Wages**
+- **Labor market conditions**: If a job is in high demand, wages might be higher.
+- **Industry standards**: Some industries (like tech or finance) have higher pay even with similar productivity.
+- **Company policies**: Some companies may offer higher wages for higher productivity, but this is not universal.
+- **Economic conditions**: Inflation, recession, or other macroeconomic factors can affect wages regardless of productivity.
+
+---
+
+### 4. **Examples**
+- A worker in a high-tech company might be more productive, but their wage might be higher than a worker in a less profitable job.
+- A
+
+[9] What is the difference between a historical trigger and a long-term cause?
+A **historical trigger** and a **long-term cause** are both concepts used in historical analysis, but they refer to different levels of time scale and influence in shaping historical events.
+
+---
+
+### **Historical Trigger**
+
+- **Definition**: A **historical trigger** is a specific event, person, or condition that directly leads to a particular historical event or development.
+- **Time Scale**: It is a **short-term** event that acts as a catalyst or starting point for a larger historical development.
+- **Example**: The **French Revolution** (1789) was triggered by the **Storming of the Bastille** in July 1789, which was a direct, immediate event that led to the revolution.
+
+---
+
+### **Long-Term Cause**
+
+- **Definition**: A **long-term cause** is a factor that influences or shapes historical events over a **longer period of time**, often spanning multiple generations or centuries.
+- **Time Scale**: It is a **systemic or structural** factor that has a lasting, cumulative effect on history.
+- **Example**: The **rise of capitalism** in the 16th–18th centuries was a long-term cause of the Industrial Revolution in the 19th century.
+
+---
+
+### **Key Difference**
+
+| **Aspect**         | **Historical Trigger**                  | **Long-Term Cause**                          |
+|--------------------|----------------------------------------|---------------------------------------------|
+| **Time Scale**     | Short-term
+
+[10] What is a necessary condition versus a sufficient condition?
+A **necessary condition** and a **sufficient condition** are concepts from logic and mathematics that describe the relationship between different events or conditions in a statement.
+
+---
+
+### 🔹 **Sufficient Condition**
+
+A **sufficient condition** is a condition that, if met, **guarantees** the outcome.
+
+- **In logic terms:** If $ A $ is a sufficient condition for $ B $, then $ A \Rightarrow B $.
+- That means: If $ A $ is true, then $ B $ must be true.
+
+**Example:**  
+- "If it rains, then the ground will be wet."  
+  - "It rains" is a **sufficient condition** for "the ground will be wet."  
+  - If it rains, then the ground is wet.  
+  - But it doesn't mean that if the ground is wet, it must have rained.
+
+---
+
+### 🔹 **Necessary Condition**
+
+A **necessary condition** is a condition that **must** be met for the outcome to occur.
+
+- **In logic terms:** If $ B $ is a necessary condition for $ A $, then $ B \Rightarrow A $.
+- That means: For $ A $ to be true, $ B $ must be true.
+
+**Example:**  
+- "To get a good grade, you must do your homework."  
+  - "Doing your homework" is a **necessary condition** for "getting a good grade."  
+  - It
+
+===== B - Prompt engineering =====
+
+[1] What is the difference between a ratio and a percentage?
+A ratio compares two quantities, while a percentage expresses a ratio as a part of a whole.
+
+**Example:**  
+- **Ratio:** 2:1 (means 2 units to 1 unit)  
+- **Percentage:** 20% (means 20 out of 100)
+
+**Difference:**  
+- **Ratio:** Can be any number (e.g., 1:2, 3:5).  
+- **Percentage:** Always based on 100 (e.g., 20%, 50%).
+
+**Key Point:**  
+A percentage is a ratio expressed as a part of 100.
+
+[2] Why does the area of a rectangle use multiplication?
+The area of a rectangle is calculated using multiplication because the area represents the total space covered by the rectangle. It is calculated as:
+
+$$
+\text{Area} = \text{Length} \times \text{Width}
+$$
+
+This formula works because the rectangle's area is the product of its two dimensions: length and width. Multiplication is used to combine these two dimensions into a single measure of area.
+
+**Example:**  
+A rectangle with a length of 4 units and a width of 3 units has an area of:
+
+$$
+4 \times 3 = 12 \text{ square units}
+$$
+
+This means the rectangle covers 12 square units of space.
+
+[3] What does a function return value do?
+A function returns a value that is the result of computations performed within the function. The purpose is to provide a result to the code that calls the function. 
+
+**Essential Mechanism:**  
+A function defines a set of instructions to perform a task. When the function is called, it executes those instructions and returns a value (or multiple values) based on the operation.
+
+**Example:**  
+```python
+def add_numbers(a, b):
+    return a + b
+
+result = add_numbers(3, 5)
+print(result)  # Output: 8
+```
+
+**Purpose:**  
+The return value allows the code that calls the function to use the result of the function's computation. This is essential for building complex programs where intermediate results are needed.
+
+[4] Why use a foreign key in a database?
+A foreign key is used in a database to enforce referential integrity. It ensures that the data in a table matches the data in another table by linking them through a common column.
+
+**Purpose:**  
+- Prevents invalid data entries.  
+- Ensures data consistency between tables.  
+- Enforces relationships between tables.
+
+**Essential Mechanism:**  
+- A foreign key in one table must match a value in the corresponding column of another table.  
+- This ensures that data is consistent and related.
+
+**Example:**  
+Suppose you have a `Customers` table and an `Orders` table. The `Orders` table has a `CustomerID` column, which must match a value in the `Customers` table's `ID` column. This ensures that each order is associated with a valid customer.
+
+**Exception:**  
+- If a foreign key is not set, the database may allow invalid or duplicate entries, leading to data inconsistencies.
+
+[5] Why does a shadow change length during the day?
+A shadow changes length during the day because the position of the sun affects the angle at which light hits an object. 
+
+During the day, the sun is high in the sky, so objects cast shorter shadows. As the sun moves lower in the sky (in the afternoon), the shadow becomes longer. 
+
+Example: At noon, the sun is high, so a stick's shadow is short. By afternoon, the sun is lower, so the shadow is longer. 
+
+This change is due to the sun's position relative to the object being shadowed.
+
+[6] What does a control group do in an experiment?
+A control group in an experiment is a group of participants or subjects that do not receive the experimental treatment. Their role is to provide a baseline for comparison. The control group helps determine if the effects observed in the experimental group are due to the treatment or other factors.
+
+**Example:**  
+In a drug trial, the control group receives a placebo (a substance with no known effect), while the experimental group receives the actual drug. Comparing the two groups helps determine if the drug works.
+
+**Key Point:**  
+The control group is essential for isolating the effect of the treatment being tested.
+
+[7] Why do sunk costs not justify continuing a project?
+Sunk costs are expenses that have already been incurred and cannot be recovered. They do not justify continuing a project because they are irrelevant to future decisions. The essential mechanism is that sunk costs should be ignored when evaluating whether to continue a project, as they do not affect the project's future profitability.
+
+**Example:**  
+If a company spends $100,000 on a research project that has not yielded results, this $100,000 is a sunk cost. The decision to continue the project should not be influenced by this expense, as it cannot be recovered. The focus should be on future costs and benefits.
+
+[8] Does higher productivity automatically mean higher wages?
+Higher productivity does not automatically mean higher wages. Productivity refers to the amount of output produced per unit of input, while wages depend on factors like labor demand, supply, and bargaining power.
+
+For example, if a company increases productivity by improving technology, it may not necessarily increase wages unless the company raises its prices or increases its workforce. Wages are often determined by the market and the value of the work performed.
+
+A concrete example: A factory increases its productivity by using automated machinery, but if the company does not increase its workforce or raise prices, wages may remain the same or even decrease.
+
+[9] What is the difference between a historical trigger and a long-term cause?
+A historical trigger is a specific event or condition that directly precedes a change or development in history. It is a key event that initiates a process. For example, the French Revolution was a historical trigger that led to the rise of democratic ideals.
+
+A long-term cause is a broader, more enduring factor that influences historical events over an extended period. It shapes the environment in which historical triggers operate. For example, industrialization is a long-term cause that influenced many historical events, including the French Revolution.
+
+**Example:**  
+- **Historical Trigger:** The French Revolution (1789)  
+- **Long-Term Cause:** Industrialization and Enlightenment thought.
+
+**Table:**
+| Type         | Definition                                  | Example                          |
+|--------------|---------------------------------------------|----------------------------------|
+| Historical Trigger | A specific event that initiates a change | The French Revolution            |
+| Long-Term Cause | A broader, enduring factor                | Industrialization and Enlightenment |
+
+[10] What is a necessary condition versus a sufficient condition?
+A necessary condition is a condition that must be met for a statement or action to be valid. It is a condition that must be true for the outcome to occur. For example, to pass a test, you must study. Here, studying is a necessary condition.
+
+A sufficient condition is a condition that, if met, guarantees the outcome. It does not necessarily mean the outcome will happen, but it is enough to ensure it. For example, if it rains, the ground gets wet. Here, rain is a sufficient condition for the ground getting wet.
+
+Example:  
+- To pass the exam, you must study. (Necessary condition)  
+- If you study, you may pass the exam. (Sufficient condition)
+
+Note: A necessary condition is not always sufficient. For instance, studying is a necessary condition to pass the exam, but it is not always sufficient on its own. You also need to practice.
+
+===== C - Fine-tuning =====
+
+[1] What is the difference between a ratio and a percentage?
+A ratio and a percentage are both mathematical expressions that describe relationships between numbers, but they differ in how they are expressed and their uses. Here's a breakdown of the key differences:
+
+---
+
+### 🔹 Ratio
+
+- **Definition**: A ratio compares two quantities.
+- **Format**: Usually written as two numbers separated by a colon (e.g., 2:3).
+- **Units**: Ratios can be unitless; they don't have units.
+- **Use**: Used to show how much one quantity is relative to another.
+- **Example**: 
+  - 2:3 means 2 parts to 3 parts.
+  - 2:3 = 2/3
+  - 2:3 = 200% (if you convert it to a percentage)
+
+---
+
+### 🔹 Percentage
+
+- **Definition**: A percentage is a way to express a ratio as a part of 100.
+- **Format**: Usually written with the symbol “%”.
+- **Units**: Percentages are relative to 100.
+- **Use**: Used to show how much one quantity is relative to another, especially in comparison.
+- **Example**:
+  - 50% means 50 per 100.
+  - 200% means 200 per 100.
+  - 2:3 = 66.67% (since 2/3 = 0.66
+
+[2] Why does the area of a rectangle use multiplication?
+A rectangle is a quadrilateral with four right angles and opposite sides of equal length. The area of a rectangle is calculated using the formula:
+
+$$
+\text{Area} = \text{length} \times \text{width}
+$$
+
+This uses multiplication because it represents the total area covered by the rectangle. To understand why multiplication is used, let’s break it down.
+
+---
+
+### 🔍 Understanding the Area Formula
+
+- The area of a shape is the amount of space it covers.
+- A rectangle has two dimensions: length and width.
+- When you multiply the length by the width, you're essentially calculating how many unit squares (or squares of 1×1) fit inside the rectangle.
+
+---
+
+### 🧩 Why Multiplication?
+
+Multiplication is used to combine two quantities to find the total area. It’s a way to count how many squares of a certain size fill the rectangle.
+
+- Imagine a rectangle that is 3 units long and 2 units wide.
+- Each square is 1×1.
+- The total number of squares is 3 × 2 = 6.
+- So the area is 6 square units.
+
+---
+
+### 🧩 Why Not Addition?
+
+- Addition would work if you were counting individual squares one by one.
+- For example, if you had 3 squares in one row and 2 in another, you’d need to add them: 3 + 2 = 5.
+- But multiplication gives you the total number
+
+[3] What does a function return value do?
+A function returns a value when it completes its execution. The value is returned to the program that calls the function. This value can be used in further calculations or passed to other functions.
+
+### Key Points:
+- A function can return one value.
+- The value is returned using the `return` statement.
+- The value can be of any data type (integers, strings, booleans, etc.).
+- Functions can return multiple values using tuples or other data types.
+
+---
+
+### Example in Python:
+
+```python
+def add_numbers(a, b):
+    return a + b
+
+result = add_numbers(3, 5)
+print(result)  # Output: 8
+```
+
+- `add_numbers` returns the sum of two numbers.
+- `result = add_numbers(3, 5)` stores the result of the function call.
+- `print(result)` outputs `8`.
+
+---
+
+### Summary:
+A function returns a value to the program that uses it. This value can be used for further processing or passed to other functions.
+
+[4] Why use a foreign key in a database?
+Foreign keys are essential in relational databases and are used to enforce referential integrity. Here’s a breakdown of why foreign keys are used and their importance:
+
+---
+
+### 🔹 1. **Enforces Referential Integrity**
+Foreign keys ensure that the data stored in a table matches the data in another table. This prevents orphaned records and maintains consistency across related tables.
+
+- Example: A `Customers` table and an `Orders` table. The `OrderID` in the `Orders` table must match an `OrderID` in the `Customers` table.
+
+---
+
+### 🔹 2. **Maintains Data Consistency**
+Foreign keys help maintain data consistency across related tables. If a record is deleted from one table, the foreign key in another table must be updated or deleted to reflect the change.
+
+- Example: If a customer is deleted from the `Customers` table, their order records should reflect this change.
+
+---
+
+### 🔹 3. **Supports Relationships Between Tables**
+Foreign keys allow tables to reference each other, forming relationships between data.
+
+- Example: A `Products` table and an `OrderDetails` table. The `ProductID` in `OrderDetails` must match a `ProductID` in `Products`.
+
+---
+
+### 🔹 4. **Prevents Data Entry Errors**
+Foreign keys help prevent invalid data. For example, you can’t create an order for a product that doesn’t exist in the `Products` table.
+
+---
+
+### 🔹 5
+
+[5] Why does a shadow change length during the day?
+A shadow changes length during the day because the position of the sun changes throughout the day. The length of the shadow depends on the angle of the sun relative to the object casting the shadow.
+
+[6] What does a control group do in an experiment?
+A control group is a group of subjects in an experiment that receives no treatment or receives a treatment that is not applied in the experimental treatment. It is used to compare against the experimental group to determine if the treatment had any effect.
+
+In other words, the control group is the group that does not receive the treatment or the treatment that is not applied in the experiment. The control group helps to isolate the effect of the treatment being tested.
+
+[7] Why do sunk costs not justify continuing a project?
+Sunk costs are costs that have already been incurred and cannot be recovered. They are irrelevant to future decisions because they cannot be changed. Sunk costs do not justify continuing a project because they do not affect the future cash flows of the project.
+
+[8] Does higher productivity automatically mean higher wages?
+No, higher productivity does not automatically mean higher wages. Productivity and wages are related, but they are not directly equivalent. Productivity measures how much output a worker produces relative to their inputs, while wages reflect the compensation paid to workers for their labor. Here's a breakdown of the relationship:
+
+---
+
+### 1. **Productivity vs. Wages**
+- **Productivity** measures how much output a worker produces relative to their inputs (e.g., hours worked, resources used).
+- **Wages** are the compensation paid to workers for their labor.
+
+---
+
+### 2. **Productivity Can Be Increased Without Wages Increasing**
+- Productivity can rise due to better technology, more efficient processes, or better training.
+- However, wages depend on the cost of production, demand for labor, and other market forces.
+- For example, if a factory becomes more efficient, it might produce more goods, but if the cost of production increases, wages might not rise proportionally.
+
+---
+
+### 3. **Productivity Can Be Increased Without Wages Rising**
+- If productivity increases, it might be due to automation or better management.
+- Wages might not increase unless the demand for labor rises or the cost of production falls.
+
+---
+
+### 4. **Productivity and Wages Are Linked, But Not Directly**
+- Productivity increases can lead to higher wages if the market demands more labor.
+- For example, if a company becomes more efficient, it might hire more workers
+
+[9] What is the difference between a historical trigger and a long-term cause?
+A historical trigger and a long-term cause are related to the development of historical events, but they differ in their temporal scope and their role in initiating events.
+
+---
+
+### Historical Trigger
+
+- A **historical trigger** refers to a specific event, person, or condition that acts as a catalyst or starting point for a historical event.
+- It is a **specific event** that can initiate or influence a larger historical development.
+- Historical triggers are often **events that occur at a specific time and place**.
+- They can be **individual events** (e.g., a battle, a treaty, a political act) that set the stage for larger historical developments.
+
+---
+
+### Long-Term Cause
+
+- A **long-term cause** refers to a broader, more enduring factor that influences historical events over a long period.
+- It is a **systemic or structural condition** that shapes history over time.
+- Long-term causes are often **social, economic, political, or ideological** in nature.
+- They provide the **foundation** or **context** for historical events and developments.
+
+---
+
+### Examples
+
+1. **Historical Trigger**:
+   - The **French Revolution** (1789) was triggered by the Estates-General.
+   - The **French Revolution** itself was a historical trigger for the rise of nationalism and modern democracy.
+
+2. **Long-Term Cause**:
+   - The **rise of capitalism** in Europe was a long-term cause of industrialization and modernization.
+
+
+[10] What is a necessary condition versus a sufficient condition?
+A necessary condition and a sufficient condition are two types of conditions that can be used to evaluate the truth of a statement or the validity of a logical argument.
+
+---
+
+### 🔹 Sufficient Condition
+
+A **sufficient condition** is a condition that, if met, guarantees that the conclusion will follow.
+
+- If A is a sufficient condition for B, then A → B.
+- A is sufficient for B if A is enough to ensure B.
+
+> Example:  
+> If it rains heavily, then the ground will be wet.  
+> → "It rains heavily" is a sufficient condition for "the ground is wet."
+
+---
+
+### 🔹 Necessary Condition
+
+A **necessary condition** is a condition that must be met for the conclusion to be true.
+
+- If A is a necessary condition for B, then B → A.
+- A is necessary for B if B cannot happen without A.
+
+> Example:  
+> To open the door, you need a key.  
+> → "You need a key" is a necessary condition for "you can open the door."
+
+---
+
+### 🧠 Summary
+
+| Condition Type | Definition | Symbol | Direction |
+|---------------|-----------|--------|-----------|
+| Sufficient Condition | A → B | A → B | Sufficient |
+| Necessary Condition | B → A | B → A | Necessary |
+
+---
+
+### 🧩 Summary in Words
+
+- A **sufficient condition** guarantees the result.
+- A **necessary condition** must be met
+
+===== D - Combined =====
+
+[1] What is the difference between a ratio and a percentage?
+A ratio compares two quantities without units, while a percentage expresses a ratio as a part of 100.
+
+Example:  
+- Ratio: 2:3 → means 2 parts to 3 parts.  
+- Percentage: 2:3 = 66.67% → means 66.67 parts per 100.
+
+A ratio can be expressed as a percentage by dividing the two quantities and multiplying by 100.
+
+[2] Why does the area of a rectangle use multiplication?
+A rectangle has length and width. To find its area, you multiply length by width. This works because area measures the total space inside a shape.
+
+[3] What does a function return value do?
+A function returns a value when it completes its execution. The value can be a result of calculations, data retrieval, or other operations. The purpose is to provide a result to the code that calls the function.
+
+[4] Why use a foreign key in a database?
+A foreign key is used in a database to enforce referential integrity. It ensures that the data in one table matches the data in another table.
+
+[5] Why does a shadow change length during the day?
+A shadow changes length during the day because the position of the sun relative to the Earth changes throughout the day. When the sun is higher in the sky (like in the morning or afternoon), its rays hit the Earth at a shallower angle, making shadows longer. As the sun rises and moves northward, its rays hit at a steeper angle, making shadows shorter. The exact length depends on the sun's position and the angle of the light rays hitting the surface.
+
+[6] What does a control group do in an experiment?
+A control group is a group of subjects in an experiment that does not receive the experimental treatment. Its purpose is to provide a baseline for comparison. The control group helps determine if the treatment had an effect by comparing its results to those of the treatment group.
+
+Example: In a drug trial, one group receives the drug (treatment), and another group receives a placebo (no drug). The control group helps determine if the drug works.
+
+[7] Why do sunk costs not justify continuing a project?
+Sunk costs are costs that have already been incurred and cannot be recovered. They do not justify continuing a project because they are irrelevant to future decisions. The essential mechanism is that sunk costs should not influence future actions. For example, if a company spends $100,000 on a project and it is no longer viable, that $100,000 is a sunk cost. The decision to abandon the project should not be influenced by this cost.
+
+[8] Does higher productivity automatically mean higher wages?
+Higher productivity does not automatically translate to higher wages. Productivity measures how much output is produced relative to input, while wages depend on labor demand, supply, and bargaining power.
+
+For example, if a factory increases its output by 20% due to better technology, it may not necessarily raise wages unless the employer increases labor costs or raises prices. Wages depend on the labor market and employer policies.
+
+A concrete example: A factory doubles its production due to automation. If the employer raises wages to match the increased labor costs, wages may rise. However, if the employer maintains old wages, productivity gains may not translate to higher wages.
+
+[9] What is the difference between a historical trigger and a long-term cause?
+A historical trigger is an event or condition that initiates a change or event at a specific point in time. It acts as a catalyst, initiating a process that leads to a change. For example, the invention of the printing press was a historical trigger that led to the Reformation.
+
+A long-term cause is a factor that influences events over a period of time, often indirectly. It shapes the environment in which historical triggers operate. For example, industrialization is a long-term cause that created the conditions for technological change.
+
+A historical trigger is a specific event that starts a process, while a long-term cause is a broader factor that influences multiple events.
+
+[10] What is a necessary condition versus a sufficient condition?
+A necessary condition is a condition that must be true for a statement or outcome to be valid. A sufficient condition is one that guarantees the outcome, but it does not necessarily ensure it.

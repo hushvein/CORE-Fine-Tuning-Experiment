@@ -1,0 +1,299 @@
+
+[1/10] What is the difference between syntax and semantics?
+
+Syntax analyzes the structure of sentences, while semantics analyzes the meaning of words and phrases.
+
+| |Syntax|Semantics|
+|---|---|---|
+|Analyzes|The structure of language|The meaning of words and phrases|
+|Focus|Form|Content|
+|Example|Grammatical structure|What a word means|
+
+| |Syntax|Semantics|
+|---|---|---|
+|Analyzes|The structure of sentences|The meaning of sentences|
+|Focus|Form|Content|
+|Example|Grammatical structure|What a sentence conveys|
+
+| |Syntax|Semantics|
+|---|---|---|
+|Analyzes|The structure of language|The meaning of language|
+|Focus|Form|Content|
+|Example|Grammatical structure|What a sentence conveys|
+
+| |Syntax|Semantics|
+|---|---|---|
+|Analyzes|The structure of language|The meaning of language|
+|Focus|Form|Content|
+|Example|Grammatical structure|What a sentence conveys|
+
+| |Syntax|Semantics|
+|---|---|---|
+|Analyzes|The structure of language|The meaning of language|
+|Focus|Form|Content|
+|Example|Grammatical structure|What a sentence conveys| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+
+
+[2/10] What could a locked door symbolize in a story?
+
+A locked door can symbolize many things depending on the context and the story. Here are some common interpretations:
+
+1. **Closure or Restriction**: A locked door can symbolize that access is restricted or that a person cannot leave without permission. It can represent a barrier to freedom or a constraint.
+
+2. **Censorship or Control**: A locked door can symbolize control. It may represent a society or authority that restricts people, their knowledge, or their freedom.
+
+3. A person’s isolation or entrapment: A locked door can symbolize that a character is isolated or trapped. It may represent their desire to escape or their need to remain.
+
+4. A secret or hidden knowledge: A locked door can represent a hidden secret or a secret that must be discovered.
+
+5. A person’s fear or fear of consequences: A locked door can symbolize that a person is afraid of what might happen if they speak or act.
+
+6. A symbol of sacrifice: A locked door can represent that the person must remain behind, not to escape, but to remain.
+
+7. A symbol of the unknown: A locked door can represent the unknown or the unknown future.
+
+8. A symbol of the past: A locked door can represent that the person must not look back or that they are not allowed to leave.
+
+9. A symbol of a choice: A locked door can represent a choice between two paths. It can be a symbol of the decision to remain or to leave.
+
+
+
+
+[3/10] Why does a longer lever make lifting a load easier?
+
+A longer lever makes lifting a load easier because it reduces the effort required to lift the load. This is explained by the principle of mechanical advantage.
+
+| | | |
+|---|---|---
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+|
+
+
+[4/10] What is the difference between usability and accessibility?
+
+Usability and accessibility are related but distinct design goals. Both aim to improve user experience, but they focus on different aspects.
+
+| Focus | Usability | Accessibility |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+|
+
+
+[5/10] Why are time zones not perfectly straight lines?
+
+Time zones are not perfectly straight lines because the Earth rotates on its axis, and the Earth is not a perfect sphere. Both of these factors must be considered when setting time zones.
+
+1. Earth is not a perfect sphere. The Earth is an oblate spheroid, meaning it is slightly flattened at the poles and stretched at the equator. This means that the length of a degree of longitude varies between the poles and the equator. For example, at the poles, a degree is about 111 km, and at the equator, it is about 111 km. This variation must be considered when setting time zones.
+
+2. The Earth rotates on its axis, and the rotation is not uniform. At the equator, the speed is about 1675 m/s, and at the poles, it is about 463 m/s. This means that the speed at which a point on the Earth moves is not the same at all places. This must be considered when setting time zones.
+
+3. Time zones are set to reflect the local solar time at a point on the Earth. This is the time when the sun is at its highest point. However, the Earth is not at the same longitude at all times. When the sun rises in one place, it may set in another. This is why time zones must be set to reflect the local solar time at a point on the Earth.
+
+
+[6/10] What does a logarithmic scale change about the spacing between 10, 100 and 1000?
+
+A logarithmic scale compresses the distances between values when they increase by a fixed multiplicative factor. For the values 10, 100, and 1000:
+
+| Value | Log10 |
+|---|---|
+| 10 | 1 |
+| 100 | 2 |
+| 1000 | 3 |
+
+On a logarithmic scale, the distance between 10 and 100 is the same as between 100 and 1000. Both increases by a factor of 10. On a linear scale, the distance would increase by 100 units, but on a logarithmic scale, the spacing remains consistent.
+
+
+[7/10] Does SELECT DISTINCT delete duplicate rows from the original SQL table?
+
+No. `SELECT DISTINCT` does not delete rows; it selects distinct rows from the result set.
+
+| `SELECT DISTINCT` | Does not delete rows | Selects rows with unique values |
+|---|---|---|
+| `SELECT DISTINCT` | | |
+
+| `SELECT` | `SELECT DISTINCT` | |
+|---|---|---|
+| `SELECT` | | |
+| `SELECT *` | | |
+| `SELECT * FROM table` | | |
+| `SELECT * FROM table ORDER BY id` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT * FROM table ORDER BY id LIMIT 10` | | |
+| `SELECT *
+
+
+[8/10] Does an object moving at constant speed always have zero acceleration?
+
+No. An object moving at constant velocity has zero acceleration. If velocity is constant, then velocity is not changing, and acceleration is the rate at which velocity changes. If velocity is not changing, then acceleration must be zero.
+
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+
+
+[9/10] Why can a price ceiling cause a shortage?
+
+A price ceiling is a maximum price set by the government or market. It restricts how much sellers can set the price. If the price ceiling is not enough to cover the cost of production, producers may want to remove the price ceiling and set a higher price. If the price ceiling is too low, the quantity supplied cannot increase quickly enough. If the price ceiling is not enough to cover the cost of production, producers may want to remove the price ceiling and set a higher price. If the price ceiling is too low, the quantity supplied cannot increase quickly enough. If the price ceiling is not enough to cover the cost of production, producers may want to remove the price ceiling and set a higher price. If the price ceiling is too low, the quantity supplied cannot increase quickly enough. If the price ceiling is not enough to cover the cost of production, producers may want to remove the price ceiling and set a higher price. If the price ceiling is too low, the quantity supplied cannot increase quickly enough. If the price ceiling is not enough to cover the cost of production, producers may want to remove the price ceiling and set a higher price. If the price ceiling is too low, the quantity supplied cannot increase quickly enough. If the price ceiling is not enough to cover the cost of production, producers may want to remove the price ceiling and set a higher price. If the price ceiling is too low, the quantity supplied cannot increase quickly enough. If the price ceiling is not enough to cover the cost
+
+
+[10/10] What is wrong with arguing that a proposal must be bad because its author is unlikeable?
+
+The argument that a proposal must be bad because its author is unlikeable can be considered flawed for several reasons. Evidence and reasoning must support the claim, and a person’s character can be independent evidence of the quality or validity of their argument.
+
+Here are the key points to consider:
+
+1. **Evidence vs. Author’s Character**: A proposal’s quality must be judged by its reasoning, evidence, support, and reasoning, not by the person who wrote it. Disagreement with the author does not automatically make the argument invalid.
+
+2. evidence is the key evidence. If a proposal is evidence, it must be supported by evidence. If it is not evidence, it must be reasoned. A person’s character can be irrelevant to the argument’s validity.
+
+3. Disagreement with the author does not automatically remove the argument from consideration. Evidence can be independent of the person who presents it.
+
+4. Disagreement can be evidence. If a person argues a point and you disagree with them, it can be evidence that their argument is not well-supported.
+
+5. Disagreement can be evidence that the argument is not well-supported. Evidence can be evidence even if the person is unlikeable.
+
+6. Disagreement can be evidence that the argument is not well-supported. Evidence can be evidence even if the person is unlikeable.
+
+7. Disagreement can be evidence that the argument is not well-supported. Evidence can be evidence even if the person is unlikeable.
+
+8. Disag
+

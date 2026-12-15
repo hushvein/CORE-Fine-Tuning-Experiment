@@ -1,0 +1,2 @@
+CORE v3 controlled dataset revision
+30 training questions unchanged; 6 responses rewritten to remove pipe-based tables or diagram syntax; other 24 responses unchanged. Original 10 validation examples unchanged byte-for-byte. Original test set omitted because it has already been inspected. Keep new final evaluation questions separate. Use the v2 training configuration except data and adapter output directories. This tests the combined effect of the six rewrites, not every possible dataset issue.

@@ -1,0 +1,51 @@
+split	line	subject	question	provenance
+train	1	Mathematics	Why do logarithms exist?	CORE reference A, adapted
+train	2	Mathematics	Why does multiplying two negative numbers give a positive?	New draft
+train	3	Mathematics	What does a derivative tell me?	New draft
+train	4	Mathematics	Are a mean and a median the same thing?	New draft
+train	5	Mathematics	Why is 1/4 smaller than 1/3 if 4 is bigger than 3?	New draft
+train	6	Programming	What is a database index, and why use one?	CORE reference B, adapted
+train	7	Programming	What does GROUP BY actually do?	CORE reference C, adapted
+train	8	Programming	What is the difference between a list and a dictionary in Python?	New draft
+train	9	Programming	What happens when I open a website?	CORE reference D, adapted
+train	10	Programming	Why does my Python loop print 0, 1, 2 instead of 1, 2, 3 when I use range(3)?	New draft
+train	11	Science	Why do we see lightning before hearing thunder?	New draft
+train	12	Science	What is the difference between mass and weight?	New draft
+train	13	Science	Why does sweat cool the body?	New draft
+train	14	Science	Does correlation prove causation?	New draft
+train	15	Science	Why does a metal spoon feel colder than a wooden spoon in the same room?	New draft
+train	16	Economics	What is opportunity cost?	CORE reference F3, candidate adapted
+train	17	Economics	Why does scarcity exist even in rich countries?	New draft
+train	18	Economics	What is the difference between revenue and profit?	New draft
+train	19	Economics	Why might the price of umbrellas rise during a sudden storm?	New draft
+train	20	Economics	What is the difference between inflation and a high price level?	New draft
+train	21	History	Why did the French Revolution begin in 1789?	CORE reference F2, candidate adapted
+train	22	History	Why is the printing press historically important?	New draft
+train	23	History	What is the difference between a primary and secondary historical source?	New draft
+train	24	History	Did the Industrial Revolution happen everywhere at the same time?	New draft
+train	25	History	Why might two eyewitness accounts of the same historical event disagree?	New draft
+train	26	Philosophy	What is the difference between a valid and a sound argument?	CORE reference F1, candidate adapted
+train	27	Philosophy	What is a contradiction?	New draft
+train	28	Philosophy	What is utilitarianism trying to maximize?	New draft
+train	29	Philosophy	If many people believe something, does that make it true?	New draft
+train	30	Philosophy	What is a counterexample and why is it useful?	New draft
+valid	1	Mathematics	What is the difference between a ratio and a percentage?	New draft
+valid	2	Mathematics	Why does the area of a rectangle use multiplication?	New draft
+valid	3	Programming	What does a function return value do?	New draft
+valid	4	Programming	Why use a foreign key in a database?	New draft
+valid	5	Science	Why does a shadow change length during the day?	New draft
+valid	6	Science	What does a control group do in an experiment?	New draft
+valid	7	Economics	Why do sunk costs not justify continuing a project?	New draft
+valid	8	Economics	Does higher productivity automatically mean higher wages?	New draft
+valid	9	History	What is the difference between a historical trigger and a long-term cause?	New draft
+valid	10	Philosophy	What is a necessary condition versus a sufficient condition?	New draft
+test	1	Linguistics	What is the difference between syntax and semantics?	New held-out draft
+test	2	Literature	What could a locked door symbolize in a story?	CORE reference F4, held out candidate adapted
+test	3	Engineering	Why does a longer lever make lifting a load easier?	New held-out draft
+test	4	Design	What is the difference between usability and accessibility?	New held-out draft
+test	5	Geography	Why are time zones not perfectly straight lines?	New held-out draft
+test	6	Mathematics	What does a logarithmic scale change about the spacing between 10, 100 and 1000?	New held-out draft
+test	7	Programming	Does SELECT DISTINCT delete duplicate rows from the original SQL table?	New held-out draft
+test	8	Science	Does an object moving at constant speed always have zero acceleration?	New held-out draft
+test	9	Economics	Why can a price ceiling cause a shortage?	New held-out draft
+test	10	Philosophy	What is wrong with arguing that a proposal must be bad because its author is unlikeable?	New held-out draft

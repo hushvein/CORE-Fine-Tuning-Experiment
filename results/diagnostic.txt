@@ -1,0 +1,1514 @@
+TRAINING FORMAT
+'<|im_start|>user\nWhy do logarithms exist?<|im_end|>\n<|im_start|>assistant\n'
+
+INFERENCE FORMAT
+'<|im_start|>user\nWhy do logarithms exist?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+
+TRAINING TARGET
+'<think>\n\n</think>\n\nLogarithms find the exponent when you already know the base and the result.\n\n| Exponentiation | Logarithm |\n|---|---|\n| 2³ = 8 | log₂(8) = 3 |\n| Find the result | Find the exponent |\n\nIf ₱100 doubles each year, reaching ₱800 takes three years: 100 → 200 → 400 → 800.<|im_end|>\n'
+
+
+===== CHECKPOINT 0 =====
+
+[1] What is the difference between a ratio and a percentage?
+
+A **ratio** and a **percentage** are both mathematical concepts that describe relationships between numbers, but they are used in slightly different contexts and have different interpretations.
+
+---
+
+### **Ratio**
+
+- **Definition**: A ratio is a comparison of two quantities, usually expressed as a number of one quantity relative to the other.
+- **Form**: It can be written as:
+  - **a : b** (colon form)
+  - **a/b** (fraction form)
+  - **a to b** (word form)
+- **Units**: Ratios are unitless (they don't have units).
+- **Example**:
+  - 2:3 (2 to 3)
+  - 4/5 (4 divided by 5)
+  - 2:3 = 0.8 (as a decimal)
+
+---
+
+### **Percentage**
+
+- **Definition**: A percentage is a way of expressing a number as a part of 100.
+- **Form**: It is written as a number with a percent sign (%).
+- **Example**:
+  - 50% = 0.5
+  - 25% = 1/4
+  - 100% = 1
+
+---
+
+### **Key Differences**
+
+| Feature         | Ratio                          | Percentage                |
+|------------------|----------------------------------|----------------------------|
+| **Definition**   | Comparison of two quantities     | A part of 100            |
+| **Units**
+
+[2] Why does the area of a rectangle use multiplication?
+
+A great question! The area of a rectangle is calculated using multiplication because of the way the shape is structured in terms of length and width.
+
+---
+
+### 🧩 What is the Area of a Rectangle?
+
+The **area** of a rectangle is the **space** it covers, and it is calculated using the formula:
+
+$$
+\text{Area} = \text{Length} \times \text{Width}
+$$
+
+---
+
+### 🧩 Why Multiplication?
+
+1. **Length and Width are two dimensions**:
+   - The **length** is how long the rectangle is.
+   - The **width** is how wide it is.
+   - These are both measurements in the same direction (like meters or centimeters).
+
+2. **Multiplication is the way to combine these two measurements**:
+   - When you multiply the length by the width, you're essentially finding how many unit squares (like 1 cm x 1 cm) fit inside the rectangle.
+
+3. **Visual Reasoning**:
+   - Imagine a grid of squares. If the rectangle is 5 units long and 3 units wide, then there are 5 rows of 3 squares each, so 5 × 3 = 15 squares in total.
+
+---
+
+### 🧩 Why Not Addition?
+
+- Addition is used when you're adding up individual parts (like 2 + 3), but in a rectangle, you're combining **two dimensions** (length and width) to find
+
+[3] What does a function return value do?
+
+A **return value** is a value that a function returns to the caller when it completes its execution. It is used to **return data or a result** from a function to the part of the program that called it.
+
+---
+
+### What does a function return value do?
+
+1. **Return data**:
+   - Functions are designed to return data to the program that called them.
+   - This data can be a number, string, boolean, object, or other data types.
+
+2. **Provide a result**:
+   - Functions often perform some computation or operation and return the result of that operation.
+
+3. **Allow for control flow**:
+   - The program can use the return value to make decisions, perform further processing, or take actions based on the result.
+
+---
+
+### Example in JavaScript:
+
+```javascript
+function addNumbers(a, b) {
+  return a + b;
+}
+
+const result = addNumbers(3, 5); // result is 8
+```
+
+- `addNumbers` returns the sum of `3` and `5`.
+- The result is then used in the program.
+
+---
+
+### Key Points:
+
+- A function can return **any data type** (primitive or complex).
+- The `return` statement is used to **return a value** from the function.
+- If a function doesn't return a value, it **defaults to `undefined`**.
+
+---
+
+### Summary:
+
+> A **return value** is the value that a function sends back
+
+[4] Why use a foreign key in a database?
+
+A **foreign key** is a critical concept in relational databases and is used to enforce **integrity** between tables in a database. Here's a breakdown of why foreign keys are used and their key purposes:
+
+---
+
+### 🔹 **1. Enforce Data Integrity**
+- A **foreign key** is a column in a table that **references** a column in another table.
+- This ensures that the data in one table is **consistent** with the data in another table.
+
+---
+
+### 🔹 **2. Maintain Relationships Between Tables**
+- Foreign keys allow you to **link** data from one table to another.
+- For example:
+  - A `Customers` table and an `Orders` table: the `OrderID` in the `Orders` table is a foreign key to the `OrderID` in the `Customers` table.
+
+---
+
+### 🔹 **3. Prevent Invalid Data**
+- By enforcing a foreign key constraint, you **prevent** the insertion or update of invalid data.
+- For example, you can't add an order to the `Orders` table if the `OrderID` in the `Customers` table doesn't exist.
+
+---
+
+### 🔹 **4. Ensure Data Consistency**
+- Foreign keys help maintain **data consistency** across the database.
+- If a record is deleted from a table, the foreign key in another table can be used to **delete or update** related records.
+
+---
+
+### 🔹 **5. Support Joins and Queries**
+-
+
+[5] Why does a shadow change length during the day?
+
+A shadow changes length during the day because the position and angle of the sun relative to the Earth and the object casting the shadow change throughout the day. Here's a breakdown of why this happens:
+
+---
+
+### 1. **Sun's Position Changes with the Sun's Path**
+- The sun appears to move across the sky from east to west during the day.
+- As the sun rises in the east, the sun's position shifts, and the angle at which it casts light on the Earth changes.
+- This causes the shadow of objects (like trees, buildings, or people) to get longer or shorter depending on where the sun is.
+
+---
+
+### 2. **Angle of the Sun and the Length of the Shadow**
+- The length of the shadow is determined by the angle of the sun relative to the object.
+- When the sun is higher in the sky (closer to the horizon), the shadow is shorter.
+- When the sun is lower in the sky (like in the afternoon or early morning), the shadow is longer.
+
+---
+
+### 3. **Time of Day and the Sun's Path**
+- In the morning, the sun is low on the horizon, so shadows are long.
+- As the day progresses, the sun rises higher, and the shadow becomes shorter.
+- In the afternoon, the sun is higher, so the shadow is shorter.
+
+---
+
+### 4. **The Role of the Sun's Position in the Sky**
+- The sun's position is influenced by the
+
+[6] What does a control group do in an experiment?
+
+In an experiment, a **control group** is a group of participants or subjects that does not receive the experimental treatment or intervention. It serves as a baseline for comparison.
+
+### Key points about a control group:
+
+1. **Baseline for Comparison**: The control group is used to compare the effects of the treatment or intervention. The results from the control group help determine whether the treatment has an actual effect.
+
+2. **No Treatment or Intervention**: The control group typically receives no treatment, or they receive a placebo (a harmless treatment that doesn't have a real effect), depending on the experiment's design.
+
+3. **Helps Identify Effects**: By comparing the control group to the experimental group (which receives the treatment), researchers can determine if the treatment caused a change in the outcome.
+
+4. **Types of Control Groups**:
+   - **Placebo-controlled**: The control group receives a placebo (a fake treatment).
+   - **No-treatment control**: The control group receives no treatment at all.
+   - **Standard condition control**: The control group receives a standard or typical condition.
+
+### Example:
+- **Experiment**: To test if a new drug reduces symptoms of a disease.
+  - **Control Group**: Patients who receive a placebo (a harmless substance).
+  - **Experimental Group**: Patients who receive the actual drug.
+
+### Summary:
+The control group is essential in experiments because it allows researchers to isolate the effect of the treatment and determine whether the observed results are due to the treatment or some other
+
+[7] Why do sunk costs not justify continuing a project?
+
+Sunk costs are costs that have already been incurred and cannot be recovered, regardless of whether a project is continued or not. These costs are irrelevant to the decision-making process regarding whether to continue a project, because they do not affect the future cash flows of the project.
+
+Here’s why sunk costs do not justify continuing a project:
+
+1. **Irrelevance to Future Decisions**:  
+   Sunk costs are already spent and cannot be recovered. Since they are irrelevant to the future outcomes of the project, they should not influence the decision to continue or abandon the project.
+
+2. **Not a Cost to Be Reversed**:  
+   Sunk costs are not recoverable, so they should not be considered in the evaluation of a project’s viability. The decision to continue a project should be based on future costs and benefits, not on past costs.
+
+3. **Not a Limiting Factor**:  
+   The decision to continue a project should be based on whether the project is profitable or not, not on whether the costs have already been incurred. The sunk cost is a past cost and does not affect the future.
+
+4. **The "Diseconomies of Scale" Effect**:  
+   If a company continues a project that has already incurred sunk costs, it may be more likely to continue it, but this is not a justification for continuing the project. The sunk cost is irrelevant to the decision.
+
+5. **The "Sunk Cost Fallacy"**:  
+   This is a common
+
+[8] Does higher productivity automatically mean higher wages?
+
+No, higher productivity does **not** automatically mean higher wages. While productivity and wages are related, they are distinct concepts, and the relationship between them depends on various factors, including:
+
+---
+
+### 1. **Productivity vs. Wages**
+- **Productivity** refers to how much output a worker produces in a given time, measured in terms of goods or services.
+- **Wages** are the compensation workers receive for their labor.
+
+---
+
+### 2. **The Relationship Between Productivity and Wages**
+- **Higher productivity** can lead to **higher wages**, but it is not a guaranteed or automatic outcome.
+- For example, if a worker becomes more efficient, they might be offered a raise or a better salary, but this depends on the employer's policies, the industry, and the market.
+
+---
+
+### 3. **Other Factors That Influence Wages**
+- **Labor market conditions**: If a job is in high demand, wages might be higher.
+- **Industry standards**: Some industries (like tech or finance) have higher pay even with similar productivity.
+- **Company policies**: Some companies may offer higher wages for higher productivity, but this is not universal.
+- **Economic conditions**: Inflation, recession, or other macroeconomic factors can affect wages regardless of productivity.
+
+---
+
+### 4. **Examples**
+- A worker in a high-tech company might be more productive, but their wage might be higher than a worker in a less profitable job.
+- A
+
+[9] What is the difference between a historical trigger and a long-term cause?
+
+A **historical trigger** and a **long-term cause** are both concepts used in historical analysis, but they refer to different levels of time scale and influence in shaping historical events.
+
+---
+
+### **Historical Trigger**
+
+- **Definition**: A **historical trigger** is a specific event, person, or condition that directly leads to a particular historical event or development.
+- **Time Scale**: It is a **short-term** event that acts as a catalyst or starting point for a larger historical development.
+- **Example**: The **French Revolution** (1789) was triggered by the **Storming of the Bastille** in July 1789, which was a direct, immediate event that led to the revolution.
+
+---
+
+### **Long-Term Cause**
+
+- **Definition**: A **long-term cause** is a factor that influences or shapes historical events over a **longer period of time**, often spanning multiple generations or centuries.
+- **Time Scale**: It is a **systemic or structural** factor that has a lasting, cumulative effect on history.
+- **Example**: The **rise of capitalism** in the 16th–18th centuries was a long-term cause of the Industrial Revolution in the 19th century.
+
+---
+
+### **Key Difference**
+
+| **Aspect**         | **Historical Trigger**                  | **Long-Term Cause**                          |
+|--------------------|----------------------------------------|---------------------------------------------|
+| **Time Scale**     | Short-term
+
+[10] What is a necessary condition versus a sufficient condition?
+
+A **necessary condition** and a **sufficient condition** are concepts from logic and mathematics that describe the relationship between different events or conditions in a statement.
+
+---
+
+### 🔹 **Sufficient Condition**
+
+A **sufficient condition** is a condition that, if met, **guarantees** the outcome.
+
+- **In logic terms:** If $ A $ is a sufficient condition for $ B $, then $ A \Rightarrow B $.
+- That means: If $ A $ is true, then $ B $ must be true.
+
+**Example:**  
+- "If it rains, then the ground will be wet."  
+  - "It rains" is a **sufficient condition** for "the ground will be wet."  
+  - If it rains, then the ground is wet.  
+  - But it doesn't mean that if the ground is wet, it must have rained.
+
+---
+
+### 🔹 **Necessary Condition**
+
+A **necessary condition** is a condition that **must** be met for the outcome to occur.
+
+- **In logic terms:** If $ B $ is a necessary condition for $ A $, then $ B \Rightarrow A $.
+- That means: For $ A $ to be true, $ B $ must be true.
+
+**Example:**  
+- "To get a good grade, you must do your homework."  
+  - "Doing your homework" is a **necessary condition** for "getting a good grade."  
+  - It
+
+===== CHECKPOINT 20 =====
+
+[1] What is the difference between a ratio and a percentage?
+
+A ratio and a percentage are both useful measures that can be used to compare quantities. However, they measure the same relative relationship but in different ways. Here is a comparison:
+
+| | Ratio | Percentage |
+|---|---|---|
+| | | |
+| | A comparison of two quantities | A comparison of two quantities |
+| | | |
+| | Can be written as | Can be written as |
+| | | |
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+|---|---|---|
+| | | |
+| | |
+
+[2] Why does the area of a rectangle use multiplication?
+
+A rectangle uses multiplication because the area is calculated by multiplying two dimensions: length and width. The area tells us how much space a shape covers, and it needs to know both the length and the width to calculate the total area.
+
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+
+[3] What does a function return value do?
+
+A function returns a value when it completes its execution. The value is the result of the function's calculation or operation.
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+[4] Why use a foreign key in a database?
+
+A foreign key is a constraint that ensures that the values stored in one table match the values stored in another table. A foreign key helps maintain referential integrity between tables. The use of a foreign key ensures that the data remains consistent and reliable.
+
+A foreign key helps to ensure that the data in one table matches the data in another table. This helps to prevent invalid data and ensures that the data remains consistent.
+
+A foreign key helps to ensure that the data in one table matches the data in another table. This helps to prevent invalid data and ensures that the data remains consistent.
+
+A foreign key helps to ensure that the data in one table matches the data in another table. This helps to prevent invalid data and ensures that the data remains consistent.
+
+A foreign key helps to ensure that the data in one table matches the data in another table. This helps to prevent invalid data and ensures that the data remains consistent.
+
+A foreign key helps to ensure that the data in one table matches the data in another table. This helps to prevent invalid data and ensures that the data remains consistent.
+
+A foreign key helps to ensure that the data in one table matches the data in another table. This helps to prevent invalid data and ensures that the data remains consistent.
+
+A foreign key helps to ensure that the data in one table matches the data in another table. This helps to prevent invalid data and ensures that the data remains consistent.
+
+A foreign key helps to ensure that the data in one table matches the data in another table. This
+
+[5] Why does a shadow change length during the day?
+
+A shadow changes length during the day because the position of the sun changes throughout the day. The length of the shadow depends on the angle of the sun relative to the object.
+
+| Time of Day | Sun Position | Shadow Length |
+|---|---|---|
+| Morning | High | Short |
+| Midday | Direct | Shortest |
+| Evening | Low | Long |
+
+The sun rises in the east and sets in the west. At sunrise, the sun is low and casts long shadows. As the day progresses and the sun rises higher, the shadow becomes shorter. At noon, the sun is directly overhead, so the shadow is shortest. After noon, the sun moves westward, and the shadow becomes longer again.
+
+[6] What does a control group do in an experiment?
+
+A control group is a group of participants or subjects in an experiment that does not receive treatment or treatment is applied to them. The control group serves as a baseline for comparison.
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+| | |
+|---|---|
+| | |
+
+|
+
+[7] Why do sunk costs not justify continuing a project?
+
+Sunk costs are costs that have already been incurred and cannot be recovered. They should not influence the decision to continue a project because they are irrelevant to future costs. Sunk costs should be ignored when evaluating whether to continue a project because they cannot be changed.
+
+[8] Does higher productivity automatically mean higher wages?
+
+No. Higher productivity can increase wages, but it does not automatically mean higher wages. The relationship between productivity and wages depends on several factors. Here are some key points:
+
+1. **Productivity vs. Wages:**
+   - Productivity measures how much output a worker produces relative to their time.
+   - Wages are determined by the cost of production, labor market conditions, and the value of the product.
+
+2. ₱
+3. ₱
+4. ₱
+5. ₱
+6. ₱
+7. ₱
+8. ₱
+9. ₱
+10. ₱
+
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+
+[9] What is the difference between a historical trigger and a long-term cause?
+
+A historical trigger and a long-term cause are both important in historical analysis, but they differ in their time scale and their role in the development of events.
+
+| | |
+|---|---|
+| | |
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+| | |
+|---|---|
+| | |
+| | |
+
+
+
+[10] What is a necessary condition versus a sufficient condition?
+
+A necessary condition and a sufficient condition are important in logic and reasoning. They tell you what must be true and what guarantees a result.
+
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+
+===== CHECKPOINT 40 =====
+
+[1] What is the difference between a ratio and a percentage?
+
+A ratio tells you how many times one quantity fits into another. A percentage tells you what portion one quantity is of another.
+
+| |Ratio | Percentage |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| | | |
+
+| | | |
+| | | |
+| |
+
+[2] Why does the area of a rectangle use multiplication?
+
+A rectangle has four sides: two pairs of equal length. When calculating the area of a rectangle, you need to find how much space it covers. The formula is:
+
+$$
+\text{Area} = \text{Length} \times \text{Width}
+$$
+
+| Length | Width | Area |
+|---|---|---|
+| 3 | 2 | 6 |
+| 4 | 3 | 12 |
+| 5 | 4 | 20 |
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | | |
+| | | |
+
+| | |
+
+[3] What does a function return value do?
+
+A function returns a value when it executes. The value can be the result of computation, a value from another function, or a default value if no result is needed.
+
+| Input | Output |
+|---|---|
+| `add(2, 3)` | `5` |
+| `max(10, 20)` | `20` |
+| `get_user_info()` | `User: Alice` |
+
+```python
+def add(a, b):
+    return a + b
+
+result = add(2, 3)
+print(result)  # Output: 5
+```
+```python
+def get_user_info():
+    return "User: Alice"
+
+user = get_user_info()
+print(user)  # Output: User: Alice
+```
+```python
+def greet(name):
+    return f"Hello {name}"
+
+message = greet("Alice")
+print(message)  # Output: Hello Alice
+```
+```python
+def is_even(n):
+    return n % 2 == 0
+
+is_even(4)  # Output: True
+```
+```python
+def calculate_area(radius):
+    return 3.14159 * radius * radius
+
+area = calculate_area(3)
+print(area)  # Output: 28.2743
+```
+```python
+def get_default():
+    return "Default value"
+
+default = get_default()
+print(default)  # Output: Default value
+```
+
+
+[4] Why use a foreign key in a database?
+
+A foreign key enforces referential integrity between tables in a relational database. A foreign key must match the primary key of another table. This ensures that the data remains consistent and valid.
+
+| Type | Description |
+|---|---|
+| Primary Key | A key that must not have matching values in other tables |
+| Foreign Key | A key that must match the primary key of another table |
+
+| Example |
+|---|---|
+| | |
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+
+
+[5] Why does a shadow change length during the day?
+
+A shadow can change length during the day because the position of the sun changes throughout the day. The length of the shadow depends on the angle of the sun relative to the object.
+
+| Time | Sun Position | Sun Angle | Shadow Length |
+|---|---|---|---|
+| Morning | East | Low | Long |
+| Midday | Direct | High | Short |
+| Evening | West | Low | Long |
+
+| | | |
+|---|---|---|
+| Morning | Sun rises | Low angle | | |
+| | | | |
+| | | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | |
+
+[6] What does a control group do in an experiment?
+
+A control group is a group of participants or experimental units in a study that remains unchanged relative to the treatment or intervention. It serves as a baseline to compare against other groups.
+
+| Group | Purpose |
+|---|---|
+| Control Group | Exposes the effect of the treatment or intervention |
+| Experimental Group | Receives the treatment or intervention |
+
+| Example |
+|---|---|
+| | A group of students receives a new study method. |
+| | A group of students does not receive the new study method. |
+
+| Control Group |
+|---|---|
+| - Exposes the effect of the treatment |
+| - Acts as a baseline |
+| - Helps isolate the cause-effect relationship |
+
+| Experimental Group |
+|---|---|
+| - Receives the treatment |
+| - Is the group that is studied |
+
+| Control Group |
+|---|---|
+| - Maintains the same conditions |
+| - Is not exposed to the treatment |
+
+| Control Group |
+|---|---|
+| - Acts as a control |
+| - Helps isolate the effect |
+
+| Control Group |
+|---|---|
+| - Is not given the treatment |
+| - Acts as a reference |
+
+| Control Group |
+|---|---|
+| - Is the control |
+| - Acts as a comparison |
+
+| Control Group |
+|---|---|
+| - Is not given the treatment |
+| - Acts as a control |
+
+| Control Group |
+|---|---|
+| - Is not exposed |
+
+
+[7] Why do sunk costs not justify continuing a project?
+
+A sunk cost is money or cost that has already been incurred and cannot be recovered. If a project has already spent money, and that cost is fixed, it cannot be recovered. Sunk costs should not justify continuing a project because they are irrelevant to future costs and should not influence the decision.
+
+| Cost Type | Description | Relevance |
+|---|---|---|
+| Sunk Cost | Cost already incurred and cannot be recovered | Not relevant |
+| Relevant Cost | Cost that will be incurred in future | Relevant |
+
+Sunk costs should not be used to justify continuing a project because they cannot be recovered. Evidence of sunk costs should not be used to justify further investment. If a project has already spent money, that cost should not be used to justify continuing the project.
+
+[8] Does higher productivity automatically mean higher wages?
+
+No. Higher productivity can increase wages, but it does not automatically follow that higher productivity must pay for higher wages.
+
+| Productivity | Wages |
+|---|---|
+| High | | |
+| | | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+| | |
+| | | |
+
+
+
+[9] What is the difference between a historical trigger and a long-term cause?
+
+A historical trigger is a specific event or condition that precedes a later event and helps initiate its occurrence. A long-term cause is a general factor or condition that has a long duration and can influence multiple events over time.
+
+| |Historical Trigger| |Long-Term Cause|
+|---|---|---|
+||||
+|Definition|A specific event or condition that precedes a later event and helps initiate it. |A general factor or condition that has a long duration and can influence multiple events over time.|
+||||
+|Example|The event of World War I |The development of industrialization|
+||||
+||||
+||||
+
+| | | |
+|---|---|---|
+| | | |
+| | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | | |
+
+| | | |
+| | | |
+
+[10] What is a necessary condition versus a sufficient condition?
+
+A necessary condition must be met before a result can follow. A sufficient condition guarantees that result.
+
+| Type | Definition |
+|---|---|
+| Sufficient | A condition that guarantees the result. |
+| | If A, then B. A is sufficient for B. |
+| | A → B |
+| | A must be true for B to follow. |
+
+| Necessary | A condition that must be true before the result can follow. |
+| | B must follow. |
+| | | |
+| | | |
+
+| Example |
+|---|---
+| Sufficient | If you study, then you will pass. |
+| | Study → Pass |
+| | Study is sufficient for passing. |
+| | To pass, study must be true. |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+| | |
+
+| | |
+|
